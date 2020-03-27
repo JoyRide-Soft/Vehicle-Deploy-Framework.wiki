@@ -1,1 +1,0 @@
-by JoyRide Soft
