@@ -1,3 +1,3 @@
-Welcome to the Vehicle deploy framework wiki!
+# Vehicle Deploy Framework wiki
 
-I'll explain the steps for setting up a vehicle to use the framework
+If you are looking to use the framework in your mod, visit **_Add objects to your vehicles_**
