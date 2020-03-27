@@ -3,6 +3,8 @@ Compatibility: `v0.0.1`
 
 #### _**I know it might be more interesting to scroll through it without reading the paragraphs, but trust me, every paragraph is important. I have simplified it as much as I can so it's not boring and contains all needed information.**_
 
+***
+
 # Very Simple Process
 
 This is all done in you're vehicle's class inside of the CfgVehicles class. Before you see the example, you have to understand what data the objects have to get in order to work properly:
