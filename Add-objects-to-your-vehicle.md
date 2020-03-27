@@ -28,6 +28,9 @@ class CfgVehicles {
 				type = "Item_Core"; // The object's type (example above).
 				position[] = { x, y, z }; // The object's position relative to the vehicle.
 				direction = 0 // The object's Z rotation relative to the vehicle's heading.
+
+				// I suggest you add a delay property since it is an upcoming feature. Like so:
+				delay = 5 // Time to deploy (in seconds).
 			};
 			class Supports_Multiple_Objects {
 				...
