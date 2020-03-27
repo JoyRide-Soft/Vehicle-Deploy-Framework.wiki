@@ -5,4 +5,4 @@ If you want to use this framework, **DO NOT** forget to add `"JRS_Vehicle_Deploy
 
 ***
 
-#### If you are looking to use the framework in your mod, visit _« [Add objects to your vehicles](https://github.com/JoyRide-Soft/Vehicle-deploy-framework/wiki/Add-objects-to-your-vehicle) »_.
+#### If you are looking to use the framework in your mod, visit _« [Add objects to your vehicles](https://github.com/JoyRide-Soft/Vehicle-Deploy-Framework/wiki/Add-objects-to-your-vehicle) »_.
