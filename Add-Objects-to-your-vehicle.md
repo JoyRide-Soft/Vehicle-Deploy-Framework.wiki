@@ -1,5 +1,5 @@
 # How to add objects to you mod's vehicles?
-compatibility: v0.0.1
+compatibility: `v0.0.1`
 
 I know it might be more interesting to scroll through it without reading the paragraphs, but trust me, every paragraph is important. I have simplified it as much as I can so it's not boring and contains all needed information.
 
@@ -15,7 +15,7 @@ The hierarchy:
 ```c++
 class CfgVehicles {
 	class Your_Vehicle {
-		displayName = "lorem ipsum";
+		displayName = "lorem ipsum"; // Irrelevant
 		...
 		class EventHandler {
 			init = "[_this select 0] call JRS_fnc_initVehicle"; // Add the actions on the vehicle.
