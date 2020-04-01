@@ -21,7 +21,7 @@ class CfgVehicles {
 	class Your_Vehicle {
 		displayName = "lorem ipsum"; // Your configs
 		...
-		class EventHandler {
+		class EventHandlers {
 			init = "[_this select 0] call JRS_fnc_initVehicle"; // Add the actions on the vehicle.
 		};
 		class JRS_DeployItem {
