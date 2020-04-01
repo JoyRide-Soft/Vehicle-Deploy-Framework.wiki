@@ -12,6 +12,7 @@ This is all done in you're vehicle's class inside of the CfgVehicles class. Befo
 * Position : The object's position relative to the vehicle's model origin (using `modelToWorldVisual`).
 * Direction : The offset from the vehicle's heading.
 * Name (optional, no effects (v0.0.1), for debugging purposes)
+* Delay (WIP, not functional for v0.0.1)
 
 The hierarchy:
 ```c++
