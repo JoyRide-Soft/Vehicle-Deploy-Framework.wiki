@@ -24,7 +24,7 @@ class CfgVehicles {
 		class EventHandlers {
 			init = "[_this select 0] call JRS_fnc_initVehicle"; // Add the actions on the vehicle.
 		};
-		class JRS_DeployItem {
+		class JRS_DeployItems {
 			class You_Name_This_Class {
 				name = "Lorem ipsum dolor sit amet"; // Doesn't matter, can be whatever.
 				type = "Item_Core"; // The object's type (example above).
