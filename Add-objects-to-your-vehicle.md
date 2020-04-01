@@ -32,7 +32,8 @@ class CfgVehicles {
 				// I suggest you add a delay property since it is an upcoming feature. Like so:
 				delay = 5 // Time to deploy (in seconds).
 			};
-			class Supports_Multiple_Objects {
+			// It supports multiple objects.
+			class Another_Object {
 				...
 			};
 		}
