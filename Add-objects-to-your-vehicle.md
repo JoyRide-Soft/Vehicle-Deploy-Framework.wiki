@@ -11,8 +11,8 @@ This is all done in you're vehicle's class inside of the CfgVehicles class. Befo
 * Type : The object's type i.e.: CamoNet_BLUFOR_big_F.
 * Position : The object's position relative to the vehicle's model origin (using `modelToWorldVisual`).
 * Direction : The offset from the vehicle's heading.
-* DeployTime: The time it takes to deploy the object (WIP, not functional for v0.0.1)
-* PackTime: The time it takes to pack the object (WIP, not functional for v0.0.1)
+* DeployTime: The time it takes to deploy the object.
+* PackTime: The time it takes to pack the object.
 * Name (optional, no effects (v0.0.1), for debugging purposes)
 
 The hierarchy:
