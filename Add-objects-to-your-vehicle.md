@@ -18,7 +18,7 @@ The hierarchy:
 ```c++
 class CfgVehicles {
 	class Your_Vehicle {
-		displayName = "lorem ipsum"; // Irrelevant
+		displayName = "lorem ipsum"; // Your configs
 		...
 		class EventHandler {
 			init = "[_this select 0] call JRS_fnc_initVehicle"; // Add the actions on the vehicle.
